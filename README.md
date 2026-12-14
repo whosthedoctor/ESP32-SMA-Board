@@ -215,6 +215,8 @@ void loop() {
 }
 ```
 
+Assuming this works, there's another script in /Firmware that converts UART RX and TX pins to transmission, or receiving.
+
 ## Reviewer Notes
 
 Any DRC issues are chalked up to silkscreen warnings, which are cut off at JLCPCB regardless.
