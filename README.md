@@ -4,9 +4,51 @@ I am making this project in order to learn more about how ESP-32s work and how R
 
 This project uses an ESP32-C3FH4 with 4 MB of built-in flash and no external antenna, uses USB-C, and has a power LED but no GPIO LED. It is a 2-layer board, using a 52MHz crystal for the SX1280 and a 40 MHZ crystal for the ESP. It has 3 extra GPIO pins, two for RX and TX but available for other use, and one for general use, so a total of five pins, 5v, GND, and the 3 GPIOs. It has both RST and BOOT buttons.
 
+## Technical Specifications
+
+Board
+
+- Dimensions
+  - 34x26 mm, 1mm rounded corners, 2-layer FR-4, 1.6mm
+- JLCPCB Assembly
+  - 46 parts placed (economic assembly, 5 boards). Pin header and SMA connectors hand-soldered. C3/C4/C9/C10 are unpopulated.
+- Features
+  - BOOT and RST buttons, red power LED, test pads for 3.3v, 5v, and GND.
+  - 5 Pin header with 5v, GND, IO8, RX, and TX
+
+MCU
+
+- ESP32-C3FH4
+  - RISC-V, 160 MHz, 4 MB flash, 40 MHZ crystal
+
+ SX1280 + RFX2401C Radio
+
+- 2.4-2.5 GHz band
+- Modes
+  - LoRa
+  - FLRC
+  - GFSK (fastest)
+- 52 MHz crystal
+- 50-ohm SMA connector
+- Expectations
+  - +20 dBm from amp
+  - -130 dBm LoRa sensitivity
+  - No idea on range, >1 km expected
+
+Power
+
+- 1 A max current draw, 5v in, 5.1k USB-C CC pull-downs.
+
+Firmware Expectations
+
+- SX1280 runs in LDO mode, no DC-DC inductor
+- GPIO2 high = transmit, low = receive
+- GPIO2 has a pull-up, so it is in default TX mode at boot
+- RXEN is tied to 3.3v, front end never turns off.
+
 # Pictures
 
-Here are 3d renders from JLCPCB as KiCAD does not have 3d models for all:
+Here are 3d renders from JLCPCB, as KiCad does not have 3d models for all:
 ![3D front](Images/3d-front.png)
 
 ![3D back](Images/3d-back.png)
