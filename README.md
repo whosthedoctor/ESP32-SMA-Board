@@ -1,22 +1,28 @@
-## Reviewer Notes
+I am making this project in order to learn more about how ESP-32s work and how RF transmission is integrated into boards. I am making this as small as possible, but with the same dimensions and port I have right now, so all cases I have made previously will fit. It will be quite expensive, but its range will match it.
 
-Any DRC issues are chalked up to silkscreen warnings, which are cut off at JLCPCB regardless.
+# Features
 
-Any ERC issues are entirely inconsequential; missing a simple power flag will not cause the board to malfunction.
+This project uses an ESP32-C3FH4 with 4 MB of built-in flash and no external antenna, uses USB-C, and has a power LED but no GPIO LED. It is a 2-layer board, using a 52MHz crystal for the SX1280 and a 40 MHZ crystal for the ESP. It has 3 extra GPIO pins, two for RX and TX but available for other use, and one for general use, so a total of five pins, 5v, GND, and the 3 GPIOs. It has both RST and BOOT buttons.
 
-Assembly is chosen instead of a stencil as I do not have the facilities or products to manufacture in house.
+# Pictures
 
-The reason it took so little time was that most of the parts and ideas were suggested by a previous Fabricate project, where a reviewer decided that these parts were mainly a breakout, so I have integrated them into a microcontroller for this project. Also, FreeRoute was used in order to reduce design time, and the lapse is cut significantly. 
-
-## Pictures
-
+Here are 3d renders from JLCPCB as KiCAD does not have 3d models for all:
 ![3D front](Images/3d-front.png)
+
 ![3D back](Images/3d-back.png)
+
+Images from KiCad PCB routing pictures front:
+
 ![PCB front](Images/pcb-front-copper.png)
+
+KiCad Back:
+
 ![PCB back](Images/pcb-back-copper.png)
+
+and Schematic:
 ![Schematic](Images/schematic.png)
 
-## BOM
+# BOM
 
 | Part | Designator | Qty/board | Qty ordered | Unit (USD) | Line total (USD) | Vendor | Part # | Funding | Link |
 |---|---|---|---|---|---|---|---|---|---|
@@ -60,3 +66,13 @@ The reason it took so little time was that most of the parts and ideas were sugg
 | **Total** | | | | | **138.20** | | | | |
 
 Total excludes estimated import duties/taxes and payment fees.
+
+## Reviewer Notes
+
+Any DRC issues are chalked up to silkscreen warnings, which are cut off at JLCPCB regardless.
+
+Any ERC issues are entirely inconsequential; missing a simple power flag will not cause the board to malfunction.
+
+Assembly is chosen instead of a stencil as I do not have the facilities or products to manufacture in-house.
+
+The reason it took so little time was that most of the parts and ideas were suggested by a previous Fabricate project, where a reviewer decided that these parts were mainly a breakout, so I have integrated them into a microcontroller for this project. Also, FreeRoute was used in order to reduce design time, and the lapse was cut significantly (not including FreeRoute work time). 
