@@ -1,0 +1,32 @@
+Part,Type,Quantity,Unit price (USD),Line total (USD),Link,Vendor,Funding,Notes,Designator,Part Number,JLCPCB Part #,Description,Qty Ordered (5 boards)
+Walsin 0.8pF 50V NP0 0402,Part,1,0.0174,0.03,https://jlcpcb.com/partdetail/1729-RF15N0R8A500/C172853,Walsin,,Price for 2 assembled boards,C1,RF15N0R8A500,C172853,0.8pF ±0.1pF 50V NP0 0402,2
+Murata 1.2pF 50V C0G 0402,Part,2,0.0286,0.11,https://jlcpcb.com/partdetail/1186-GJM1555C1H1R2WB01D/C76899,Murata,,Price for 2 assembled boards,"C2, C28",GJM1555C1H1R2WB01D,C76899,1.2pF ±0.05pF 50V C0G 0402,4
+Samsung 470nF 10V X5R 0402,Part,1,0.0073,0.01,https://jlcpcb.com/partdetail/1877-CL05A474KP5NNNC/C47339,Samsung,,Price for 2 assembled boards,C5,CL05A474KP5NNNC,C47339,470nF ±10% 10V X5R 0402,2
+Samsung 100nF 16V X7R 0402,Part,9,0.0021,0.04,https://jlcpcb.com/partdetail/1877-CL05B104KO5NNNC/C1525,Samsung,,Price for 2 assembled boards,"C6, C7, C8, C12, C13, C17, C21, C22, C24",CL05B104KO5NNNC,C1525,100nF ±10% 16V X7R 0402,18
+Samsung 1uF 25V X5R 0402,Part,2,0.0047,0.02,https://jlcpcb.com/partdetail/1877-CL05A105KA5NQNC/C52923,Samsung,,Price for 2 assembled boards,"C11, C25",CL05A105KA5NQNC,C52923,1uF ±10% 25V X5R 0402,4
+Samsung 10pF 50V C0G 0402,Part,2,0.0049,0.02,https://jlcpcb.com/partdetail/1877-CL05C100JB5NNNC/C32949,Samsung,,Price for 2 assembled boards,"C14, C15",CL05C100JB5NNNC,C32949,10pF ±5% 50V C0G 0402,4
+Samsung 10uF 10V X5R 0603,Part,3,0.0099,0.06,https://jlcpcb.com/partdetail/1877-CL10A106KP8NNNC/C19702,Samsung,,Price for 2 assembled boards,"C16, C20, C23",CL10A106KP8NNNC,C19702,10uF ±10% 10V X5R 0603,6
+Samsung 22uF 6.3V X5R 0603,Part,1,0.0219,0.04,https://jlcpcb.com/partdetail/1877-CL10A226MQ8NRNC/C59461,Samsung,,Price for 2 assembled boards,C18,CL10A226MQ8NRNC,C59461,22uF ±20% 6.3V X5R 0603,2
+Samsung 10nF 50V X7R 0402,Part,1,0.0028,0.01,https://jlcpcb.com/partdetail/1877-CL05B103KB5NNNC/C15195,Samsung,,Price for 2 assembled boards,C19,CL05B103KB5NNNC,C15195,10nF ±10% 50V X7R 0402,2
+FH 100pF 50V C0G 0402,Part,2,0.0016,0.01,https://jlcpcb.com/partdetail/1003-0402CG101J500NT/C1546,FH,,Price for 2 assembled boards,"C26, C29",0402CG101J500NT,C1546,100pF ±5% 50V C0G 0402,4
+Walsin 0.5pF 50V NP0 0402,Part,1,0.0026,0.01,https://jlcpcb.com/partdetail/1548-0402N0R5C500CT/C152789,Walsin,,Price for 2 assembled boards,C27,0402N0R5C500CT,C152789,0.5pF ±0.25pF 50V NP0 0402,2
+Murata 3.0nH 0402 inductor,Part,1,0.0252,0.05,https://jlcpcb.com/partdetail/1186-LQG15HS3N0S02D/C19898,Murata,,Price for 2 assembled boards,L1,LQG15HS3N0S02D,C19898,3.0nH 800mA 0402,2
+Murata 2.5nH 0402 inductor,Part,1,0.0437,0.09,https://jlcpcb.com/partdetail/MurataElectronics-LQW15AN2N5C00D/C703121,Murata,,Price for 2 assembled boards,L2,LQW15AN2N5C00D,C703121,2.5nH 850mA 0402,2
+Uni-Royal 10k 1% 0402,Part,4,0.0009,0.01,https://jlcpcb.com/partdetail/1757-0402WGF1002TCE/C25744,Uni-Royal,,Price for 2 assembled boards,"R1, R6, R9, R10",0402WGF1002TCE,C25744,10kΩ ±1% 0402,8
+Uni-Royal 5.1k 1% 0402,Part,2,0.0008,0.01,https://jlcpcb.com/partdetail/1757-0402WGF5101TCE/C25905,Uni-Royal,,Price for 2 assembled boards,"R4, R5",0402WGF5101TCE,C25905,5.1kΩ ±1% 0402,4
+Uni-Royal 22R 5% 0402,Part,2,0.0010,0.01,https://jlcpcb.com/partdetail/1757-0402WGF220JTCE/C25092,Uni-Royal,,Price for 2 assembled boards,"R7, R8",0402WGF220JTCE,C25092,22Ω ±5% 0402,4
+XKB tactile switch 5.1mm,Part,2,0.0197,0.08,https://jlcpcb.com/partdetail/XKBConnection-TS-1187A-B-A-B/C318884,XKB Connection,,Price for 2 assembled boards,"SW1, SW2",TS-1187A-B-A-B,C318884,SMD tactile switch 5.1x5.1mm,4
+HRO USB-C receptacle 16P,Part,1,0.1866,0.37,https://jlcpcb.com/partdetail/KoreanHropartsElec-TYPE-C-31-M-12/C165948,HRO,,Price for 2 assembled boards,J4,TYPE-C-31-M-12,C165948,USB 2.0 Type-C 16P SMD,2
+BOOMELE 1x5 2.54mm female header,Part,1,0.0930,0.19,https://jlcpcb.com/partdetail/BOOMELE-2.54-1*5P/C50950,BOOMELE,,Price for 2 assembled boards,J2,2.54-1*5P,C50950,"1x5 2.54mm female header, through-hole",2
+AMS1117-3.3 LDO,Part,1,0.2010,0.40,https://jlcpcb.com/partdetail/AMS-AMS1117-3.3/C6186,AMS,,Price for 2 assembled boards,U4,AMS1117-3.3,C6186,3.3V 1A LDO SOT-223,2
+Espressif ESP32-C3FH4,Part,1,2.1878,4.38,https://jlcpcb.com/partdetail/EspressifSystems-ESP32-C3FH4/C2858491,Espressif,,Price for 2 assembled boards,U1,ESP32-C3FH4,C2858491,"RISC-V MCU, 4MB flash, QFN-32",2
+Semtech SX1280,Part,1,4.6043,9.21,https://jlcpcb.com/partdetail/SEMTECH-SX1280IMLTRT/C125969,Semtech,,Price for 2 assembled boards,U2,SX1280IMLTRT,C125969,"2.4GHz LoRa transceiver, QFN-24",2
+Skyworks RFX2401C,Part,1,0.9624,1.92,https://jlcpcb.com/partdetail/SkyworksSolutionsInc-RFX2401C/C19213,Skyworks,,Price for 2 assembled boards,U3,RFX2401C,C19213,"2.4GHz RF front end, QFN-16",2
+JLYE 52MHz crystal 2016,Part,1,0.1002,0.20,https://jlcpcb.com/partdetail/JLYE-Y201652MEBCX/C54973959,JLYE,,Price for 2 assembled boards,Y1,Y201652MEBCX,C54973959,52MHz SMD2016-4P,2
+Murata 40MHz crystal 8pF 2016,Part,1,0.2667,0.53,https://jlcpcb.com/partdetail/MurataElectronics-XRCGB40M000F1S1BR0/C1870451,Murata,,Price for 2 assembled boards,Y3,XRCGB40M000F1S1BR0,C1870451,40MHz 8pF ±10ppm SMD2016-4P,2
+SMA female edge-mount connector,Part,1,10.99,10.99,https://www.amazon.com/dp/B09V5811S7,Superbat,,"10-pack, hand-soldered",J3,B09V5811S7,Amazon,"1.6mm end launch, gold-plated",10
+"2.4GHz antenna, SMA male",Part,1,6.68,6.68,https://www.amazon.com/BOOBRIE-Antenna-802-11b-Aerial-Wireless/dp/B0991PKTDL,BOOBRIE,,2-pack,ANT1,B0991PKTDL,Amazon,2.4GHz SMA antenna,2
+PCB fabrication,PCB,,,,https://jlcpcb.com/capabilities/pcb-capabilities,JLCPCB,,Price pending JLCPCB quote,,,N/A,"5x, 2-layer, 1.6mm",
+"PCBA, top side, 2 boards",Part,,,,https://jlcpcb.com/pcb-assembly,JLCPCB,,Price pending JLCPCB quote,,,N/A,Assembly fees,
+Shipping to US,Shipping,,,,https://jlcpcb.com/,JLCPCB,,Price pending JLCPCB quote,,,N/A,,
+Total,,,,35.48,,,,,,,,,
