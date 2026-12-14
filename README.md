@@ -68,36 +68,35 @@ and Schematic:
 
 | Part | Designator | Qty/board | Qty ordered | Unit (USD) | Line total (USD) | Vendor | Part # | Funding | Link |
 |---|---|---|---|---|---|---|---|---|---|
-| Walsin 0.8pF 50V NP0 0402 | C1 | 1 | 5 | 0.0174 | 0.09 | Walsin | C172853 |  | [link](https://jlcpcb.com/partdetail/1729-RF15N0R8A500/C172853) |
-| Murata 1.2pF 50V C0G 0402 | C2, C28 | 2 | 10 | 0.0286 | 0.29 | Murata | C76899 |  | [link](https://jlcpcb.com/partdetail/1186-GJM1555C1H1R2WB01D/C76899) |
-| Samsung 470nF 10V X5R 0402 | C5 | 1 | 5 | 0.0073 | 0.04 | Samsung | C47339 |  | [link](https://jlcpcb.com/partdetail/1877-CL05A474KP5NNNC/C47339) |
-| Samsung 100nF 16V X7R 0402 | C6, C7, C8, C12, C13, C17, C21, C22, C24 | 9 | 45 | 0.0021 | 0.09 | Samsung | C1525 |  | [link](https://jlcpcb.com/partdetail/1877-CL05B104KO5NNNC/C1525) |
-| Samsung 1uF 25V X5R 0402 | C11, C25 | 2 | 10 | 0.0047 | 0.05 | Samsung | C52923 |  | [link](https://jlcpcb.com/partdetail/1877-CL05A105KA5NQNC/C52923) |
-| Samsung 10pF 50V C0G 0402 | C14, C15 | 2 | 10 | 0.0049 | 0.05 | Samsung | C32949 |  | [link](https://jlcpcb.com/partdetail/1877-CL05C100JB5NNNC/C32949) |
-| Samsung 10uF 10V X5R 0603 | C16, C20, C23 | 3 | 15 | 0.0099 | 0.15 | Samsung | C19702 |  | [link](https://jlcpcb.com/partdetail/1877-CL10A106KP8NNNC/C19702) |
-| Samsung 22uF 6.3V X5R 0603 | C18 | 1 | 5 | 0.0219 | 0.11 | Samsung | C59461 |  | [link](https://jlcpcb.com/partdetail/1877-CL10A226MQ8NRNC/C59461) |
-| Samsung 10nF 50V X7R 0402 | C19 | 1 | 5 | 0.0028 | 0.01 | Samsung | C15195 |  | [link](https://jlcpcb.com/partdetail/1877-CL05B103KB5NNNC/C15195) |
-| FH 100pF 50V C0G 0402 | C26, C29 | 2 | 10 | 0.0016 | 0.02 | FH | C1546 |  | [link](https://jlcpcb.com/partdetail/1003-0402CG101J500NT/C1546) |
-| Walsin 0.5pF 50V NP0 0402 | C27 | 1 | 5 | 0.0026 | 0.01 | Walsin | C152789 |  | [link](https://jlcpcb.com/partdetail/1548-0402N0R5C500CT/C152789) |
-| Murata 3.0nH 0402 inductor | L1 | 1 | 5 | 0.0252 | 0.13 | Murata | C19898 |  | [link](https://jlcpcb.com/partdetail/1186-LQG15HS3N0S02D/C19898) |
-| Murata 2.5nH 0402 inductor | L2 | 1 | 5 | 0.0437 | 0.22 | Murata | C703121 |  | [link](https://jlcpcb.com/partdetail/MurataElectronics-LQW15AN2N5C00D/C703121) |
+| Walsin 0.8pF 50V NP0 0402 | C1 | 1 | 5 | 0.0180 | 0.09 | Walsin | C172853 |  | [link](https://jlcpcb.com/partdetail/1729-RF15N0R8A500/C172853) |
+| Murata 1.2pF 50V C0G 0402 | C2, C28 | 2 | 10 | 0.0296 | 0.30 | Murata | C76899 |  | [link](https://jlcpcb.com/partdetail/1186-GJM1555C1H1R2WB01D/C76899) |
+| Samsung 470nF 10V X5R 0402 | C5 | 1 | 5 | 0.0076 | 0.04 | Samsung | C47339 |  | [link](https://jlcpcb.com/partdetail/1877-CL05A474KP5NNNC/C47339) |
+| Samsung 100nF 16V X7R 0402 | C6, C7, C8, C12, C13, C17, C21, C22, C24 | 9 | 45 | 0.0022 | 0.09 | Samsung | C1525 |  | [link](https://jlcpcb.com/partdetail/1877-CL05B104KO5NNNC/C1525) |
+| Samsung 1uF 25V X5R 0402 | C11, C25 | 2 | 10 | 0.0049 | 0.05 | Samsung | C52923 |  | [link](https://jlcpcb.com/partdetail/1877-CL05A105KA5NQNC/C52923) |
+| Samsung 10pF 50V C0G 0402 | C14, C15 | 2 | 10 | 0.0051 | 0.05 | Samsung | C32949 |  | [link](https://jlcpcb.com/partdetail/1877-CL05C100JB5NNNC/C32949) |
+| Samsung 10uF 10V X5R 0603 | C16, C20, C23 | 3 | 15 | 0.0102 | 0.16 | Samsung | C19702 |  | [link](https://jlcpcb.com/partdetail/1877-CL10A106KP8NNNC/C19702) |
+| Samsung 22uF 6.3V X5R 0603 | C18 | 1 | 5 | 0.0227 | 0.11 | Samsung | C59461 |  | [link](https://jlcpcb.com/partdetail/1877-CL10A226MQ8NRNC/C59461) |
+| Samsung 10nF 50V X7R 0402 | C19 | 1 | 5 | 0.0029 | 0.01 | Samsung | C15195 |  | [link](https://jlcpcb.com/partdetail/1877-CL05B103KB5NNNC/C15195) |
+| FH 100pF 50V C0G 0402 | C26, C29 | 2 | 10 | 0.0017 | 0.02 | FH | C1546 |  | [link](https://jlcpcb.com/partdetail/1003-0402CG101J500NT/C1546) |
+| Walsin 0.5pF 50V NP0 0402 | C27 | 1 | 5 | 0.0027 | 0.01 | Walsin | C152789 |  | [link](https://jlcpcb.com/partdetail/1548-0402N0R5C500CT/C152789) |
+| Murata 3.0nH 0402 inductor | L1 | 1 | 5 | 0.0261 | 0.13 | Murata | C19898 |  | [link](https://jlcpcb.com/partdetail/1186-LQG15HS3N0S02D/C19898) |
+| Murata 2.5nH 0402 inductor | L2 | 1 | 5 | 0.0452 | 0.23 | Murata | C703121 |  | [link](https://jlcpcb.com/partdetail/MurataElectronics-LQW15AN2N5C00D/C703121) |
 | Uni-Royal 10k 1% 0402 | R1, R6, R9, R10 | 4 | 20 | 0.0009 | 0.02 | Uni-Royal | C25744 |  | [link](https://jlcpcb.com/partdetail/1757-0402WGF1002TCE/C25744) |
 | Uni-Royal 5.1k 1% 0402 | R4, R5 | 2 | 10 | 0.0008 | 0.01 | Uni-Royal | C25905 |  | [link](https://jlcpcb.com/partdetail/1757-0402WGF5101TCE/C25905) |
 | Uni-Royal 22R 5% 0402 | R7, R8 | 2 | 10 | 0.0010 | 0.01 | Uni-Royal | C25092 |  | [link](https://jlcpcb.com/partdetail/1757-0402WGF220JTCE/C25092) |
-| XKB tactile switch 5.1mm | SW1, SW2 | 2 | 10 | 0.0197 | 0.20 | XKB Connection | C318884 |  | [link](https://jlcpcb.com/partdetail/XKBConnection-TS-1187A-B-A-B/C318884) |
-| HRO USB-C receptacle 16P | J4 | 1 | 5 | 0.1866 | 0.93 | HRO | C165948 |  | [link](https://jlcpcb.com/partdetail/KoreanHropartsElec-TYPE-C-31-M-12/C165948) |
+| XKB tactile switch 5.1mm | SW1, SW2 | 2 | 10 | 0.0204 | 0.21 | XKB Connection | C318884 |  | [link](https://jlcpcb.com/partdetail/XKBConnection-TS-1187A-B-A-B/C318884) |
+| HRO USB-C receptacle 16P | J4 | 1 | 5 | 0.1932 | 0.96 | HRO | C165948 |  | [link](https://jlcpcb.com/partdetail/KoreanHropartsElec-TYPE-C-31-M-12/C165948) |
 | BOOMELE 1x5 2.54mm female header | J2 | 1 | 5 | 0.0930 | 0.46 | BOOMELE | C50950 |  | [link](https://jlcpcb.com/partdetail/BOOMELE-2.54-1*5P/C50950) |
-| AMS1117-3.3 LDO | U4 | 1 | 5 | 0.2010 | 1.01 | AMS | C6186 |  | [link](https://jlcpcb.com/partdetail/AMS-AMS1117-3.3/C6186) |
-| Espressif ESP32-C3FH4 | U1 | 1 | 5 | 2.1878 | 10.94 | Espressif | C2858491 |  | [link](https://jlcpcb.com/partdetail/EspressifSystems-ESP32-C3FH4/C2858491) |
-| Semtech SX1280 | U2 | 1 | 5 | 4.6043 | 23.02 | Semtech | C125969 |  | [link](https://jlcpcb.com/partdetail/SEMTECH-SX1280IMLTRT/C125969) |
-| Skyworks RFX2401C | U3 | 1 | 5 | 0.9624 | 4.81 | Skyworks | C19213 |  | [link](https://jlcpcb.com/partdetail/SkyworksSolutionsInc-RFX2401C/C19213) |
-| HD 52MHz crystal 2016 | Y1 | 1 | 5 | 0.1428 | 0.71 | HD | C781783 |  | [link](https://jlcpcb.com/parts/componentSearch?searchTxt=C781783) |
-| Murata 40MHz crystal 8pF 2016 | Y3 | 1 | 5 | 0.2667 | 1.33 | Murata | C1870451 |  | [link](https://jlcpcb.com/partdetail/MurataElectronics-XRCGB40M000F1S1BR0/C1870451) |
+| AMS1117-3.3 LDO | U4 | 1 | 5 | 0.2081 | 1.05 | AMS | C6186 |  | [link](https://jlcpcb.com/partdetail/AMS-AMS1117-3.3/C6186) |
+| Espressif ESP32-C3FH4 | U1 | 1 | 5 | 2.2649 | 11.33 | Espressif | C2858491 |  | [link](https://jlcpcb.com/partdetail/EspressifSystems-ESP32-C3FH4/C2858491) |
+| Semtech SX1280 | U2 | 1 | 5 | 4.7666 | 23.83 | Semtech | C125969 |  | [link](https://jlcpcb.com/partdetail/SEMTECH-SX1280IMLTRT/C125969) |
+| Skyworks RFX2401C | U3 | 1 | 5 | 0.9963 | 4.98 | Skyworks | C19213 |  | [link](https://jlcpcb.com/partdetail/SkyworksSolutionsInc-RFX2401C/C19213) |
+| HD 52MHz crystal 2016 | Y1 | 1 | 5 | 0.1478 | 0.74 | HD | C781783 |  | [link](https://jlcpcb.com/parts/componentSearch?searchTxt=C781783) |
+| Murata 40MHz crystal 8pF 2016 | Y3 | 1 | 5 | 0.2761 | 1.38 | Murata | C1870451 |  | [link](https://jlcpcb.com/partdetail/MurataElectronics-XRCGB40M000F1S1BR0/C1870451) |
 | SMA female edge-mount connector | J3 | 1 | 10 | 0.00 | 0.00 | Superbat | B09V5811S7 | Already owned | [link](https://www.amazon.com/dp/B09V5811S7) |
 | 2.4GHz antenna, SMA male | ANT1 | 2 | 4 | 6.68 | 13.36 | BOOBRIE | B0991PKTDL |  | [link](https://www.amazon.com/BOOBRIE-Antenna-802-11b-Aerial-Wireless/dp/B0991PKTDL) |
 | KENTO red LED 0603 | D1 | 1 | 5 | 0.00 | 0.00 | Hubei KENTO | C2286 |  | [link](https://jlcpcb.com/parts/componentSearch?searchTxt=C2286) |
 | Uni-Royal 1k 1% 0402 | R2 | 1 | 5 | 0.00 | 0.00 | Uni-Royal | C11702 |  | [link](https://jlcpcb.com/parts/componentSearch?searchTxt=C11702) |
-| JLC component order difference |  | 1 |  | 1.56 | 1.56 | JLCPCB |  |  | [link](https://cart.jlcpcb.com/) |
 | PCB fabrication, 5 boards |  | 1 |  | 4.00 | 4.00 | JLCPCB |  |  | [link](https://jlcpcb.com/capabilities/pcb-capabilities) |
 | PCBA setup fee |  | 1 |  | 8.24 | 8.24 | JLCPCB |  |  | [link](https://jlcpcb.com/pcb-assembly) |
 | PCBA stencil |  | 1 |  | 1.55 | 1.55 | JLCPCB |  |  | [link](https://jlcpcb.com/pcb-assembly) |
