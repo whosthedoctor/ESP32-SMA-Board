@@ -24,7 +24,7 @@ Semtech SX1280,Part,1,4.6043,9.21,https://jlcpcb.com/partdetail/SEMTECH-SX1280IM
 Skyworks RFX2401C,Part,1,0.9624,1.92,https://jlcpcb.com/partdetail/SkyworksSolutionsInc-RFX2401C/C19213,Skyworks,,Price for 2 assembled boards,U3,RFX2401C,C19213,"2.4GHz RF front end, QFN-16",2
 JLYE 52MHz crystal 2016,Part,1,0.1002,0.20,https://jlcpcb.com/partdetail/JLYE-Y201652MEBCX/C54973959,JLYE,,Price for 2 assembled boards,Y1,Y201652MEBCX,C54973959,52MHz SMD2016-4P,2
 Murata 40MHz crystal 8pF 2016,Part,1,0.2667,0.53,https://jlcpcb.com/partdetail/MurataElectronics-XRCGB40M000F1S1BR0/C1870451,Murata,,Price for 2 assembled boards,Y3,XRCGB40M000F1S1BR0,C1870451,40MHz 8pF ±10ppm SMD2016-4P,2
-SMA female edge-mount connector,Part,1,10.99,10.99,https://www.amazon.com/dp/B09V5811S7,Superbat,,"10-pack, hand-soldered",J3,B09V5811S7,Amazon,"1.6mm end launch, gold-plated",10
+SMA female edge-mount connector,Part,1,0.00,0.00,https://www.amazon.com/dp/B09V5811S7,Superbat,Already owned,Already owned (from SX1280 Fabricate project 10-pack); hand-soldered,J3,B09V5811S7,Amazon,"1.6mm end launch, gold-plated",10
 "2.4GHz antenna, SMA male",Part,1,6.68,6.68,https://www.amazon.com/BOOBRIE-Antenna-802-11b-Aerial-Wireless/dp/B0991PKTDL,BOOBRIE,,2-pack,ANT1,B0991PKTDL,Amazon,2.4GHz SMA antenna,2
 KENTO red LED 0603,Part,1,0.00,0.00,https://jlcpcb.com/parts/componentSearch?searchTxt=C2286,Hubei KENTO,,Power LED; price included in JLC component order difference row,D1,KT-0603R,C2286,"Red LED 0603, power indicator",2
 Uni-Royal 1k 1% 0402,Part,1,0.00,0.00,https://jlcpcb.com/parts/componentSearch?searchTxt=C11702,Uni-Royal,,LED resistor; price included in JLC component order difference row,R2,0402WGF1001TCE,C11702,1kΩ ±1% 0402,2
@@ -36,4 +36,4 @@ Extended part fees,Part,1,33.99,33.99,https://jlcpcb.com/pcb-assembly,JLCPCB,,11
 SMT assembly,Part,1,0.99,0.99,https://jlcpcb.com/pcb-assembly,JLCPCB,,,,,N/A,,
 Nitrogen reflow,Part,1,0.86,0.86,https://jlcpcb.com/pcb-assembly,JLCPCB,,Required for Economic,,,N/A,,
 "Shipping, UPS Express Saver",Shipping,1,27.58,27.58,https://jlcpcb.com/,JLCPCB,,Cheapest option over $59; duties/tax not included,,,N/A,,
-Total,,,,115.28,,,,,,,,,
+Total,,,,104.29,,,,,,,,,
