@@ -627,9 +627,9 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "v1/",
+      "plot": "v2/",
       "specctra_dsn": "../../../Desktop/ESP32 SMA Board.dsn",
-      "step": "",
+      "step": "v2/v2.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
@@ -764,7 +764,7 @@
         "uuid": "eb5c6c3f-1046-4887-be0d-8a9b572ae6ab"
       }
     ],
-    "used_designators": "#PWR1-55,#PWR57-71,C1-29,J1-5,L1-3,R1-10,SW1-3,U1-5,Y1-3",
+    "used_designators": "#PWR1-55,#PWR57-71,C1-29,D1-2,J1-5,L1-3,R1-10,SW1-3,TP1-4,U1-5,Y1-3",
     "variants": []
   },
   "sheets": [
